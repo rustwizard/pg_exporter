@@ -295,7 +295,9 @@ cargo test --test integration
 
 ## License
 
-BSD 3-Clause License. See [LICENSE](LICENSE) for details.
+The original source code is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). This is a source-available license, not OSI-approved open source.
+
+Third-party dependencies and files retain their respective licenses.
 
 ## Thanks to
 
